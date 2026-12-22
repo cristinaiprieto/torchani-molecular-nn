@@ -2,7 +2,7 @@
 
 I trained per-element neural networks on atomic environment vectors from the [ANI-1 dataset](https://github.com/isayev/ANI1_dataset) to predict molecular potential energies. The final model reaches about 1.2 to 1.4 kcal/mol test MAE across 5-fold cross-validation and repeated runs. The original ANI-1 paper reports 1.3 kcal/mol RMSE.
 
-Course final project for Machine Learning for Molecular Synthesis at UC Berkeley. The full write-up is in [Final Report.pdf](Final%20Report.pdf).
+The full write-up is in [Final Report.pdf](Final%20Report.pdf).
 
 ## What I tried
 
