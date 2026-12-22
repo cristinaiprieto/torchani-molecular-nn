@@ -15,7 +15,7 @@ The full write-up is in [Final Report.pdf](Final%20Report.pdf).
 
 | Model | Test MAE (kcal/mol) |
 | --- | --- |
-| Baseline | fill in from notebook |
+| Baseline | 1.48 |
 | L2 = 1e-7 | 1.43 |
 | L2 = 1e-7 + normalization, 5-fold CV | about 1.2 |
 
